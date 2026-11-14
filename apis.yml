@@ -20,19 +20,18 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: low
+  confidence: medium
   source:
   - plans
+  - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-sagemaker.png
 name: Amazon SageMaker
-description: Amazon SageMaker is a fully managed machine learning platform that enables developers and
-  data scientists to build, train, and deploy machine learning models at scale. SageMaker removes the
-  heavy lifting from each step of the machine learning process, providing built-in algorithms, managed
-  Jupyter notebooks, distributed training, automatic model tuning, and one-click deployment to production
-  endpoints with auto-scaling.
+description: Amazon SageMaker is a fully managed machine learning platform that enables developers and data scientists to build, train, and deploy
+  machine learning models at scale. SageMaker removes the heavy lifting from each step of the machine learning process, providing built-in algorithms,
+  managed Jupyter notebooks, distributed training, automatic model tuning, and one-click deployment to production endpoints with auto-scaling.
 url: https://aws.amazon.com/sagemaker/
 baseURL: https://api.sagemaker.amazonaws.com
 kind: company
@@ -55,987 +54,59 @@ tags_raw:
 - Training
 - Machine-Learning
 - Model Training
-apis:
-- name: Amazon SageMaker Runtime API
-  description: >-
-    The Amazon SageMaker AI runtime API for invoking deployed model endpoints to get real-time inference
-    predictions.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Inference
-  - Runtime
-  - Machine Learning
-  tags_raw:
-  - Inference
-  - Runtime
-  - Machine Learning
-  - Machine-Learning
-  properties:
-  - type: Documentation
-    url: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-- name: Amazon SageMaker Feature Store Runtime API
-  description: >-
-    Data plane API operations for the Amazon SageMaker Feature Store supporting put, delete, and retrieve
-    operations for ML features.
-  humanURL: >-
-    https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Feature_Store_Runtime.html
-  baseURL: https://featurestore-runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Feature Store
-  - Machine Learning
-  - Data
-  tags_raw:
-  - Feature Store
-  - Machine Learning
-  - Data
-  - Machine-Learning
-  properties:
-  - type: Documentation
-    url: >-
-      https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Feature_Store_Runtime.html
-- name: Amazon SageMaker Metrics Service API
-  description: >-
-    Data plane API operations for Amazon SageMaker Metrics for putting and retrieving metrics related
-    to training runs.
-  humanURL: >-
-    https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Metrics_Service.html
-  baseURL: https://metrics.sagemaker.{region}.amazonaws.com
-  tags:
-  - Metrics
-  - Training
-  - Machine Learning
-  tags_raw:
-  - Metrics
-  - Training
-  - Machine Learning
-  - Machine-Learning
-  properties:
-  - type: Documentation
-    url: >-
-      https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Metrics_Service.html
-- name: Amazon SageMaker Geospatial API
-  description: >-
-    APIs for creating and managing Amazon SageMaker geospatial capabilities including earth observation
-    jobs and vector enrichment jobs.
-  humanURL: >-
-    https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_geospatial_capabilities.html
-  baseURL: https://sagemaker-geospatial.{region}.amazonaws.com
-  tags:
-  - Geospatial
-  - Machine Learning
-  - Amazon Web Services
-  tags_raw:
-  - Geospatial
-  - Machine Learning
-  - AWS
-  - Machine-Learning
-  properties:
-  - type: Documentation
-    url: >-
-      https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_geospatial_capabilities.html
-- name: Amazon SageMaker Edge Manager API
-  description: >-
-    SageMaker Edge Manager dataplane service for communicating with active edge agents running ML models
-    on edge devices.
-  humanURL: >-
-    https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_Sagemaker_Edge.html
-  baseURL: https://edge.sagemaker.{region}.amazonaws.com
-  tags:
-  - Edge
-  - IoT
-  - Machine Learning
-  tags_raw:
-  - Edge
-  - IoT
-  - Machine Learning
-  - Machine-Learning
-  properties:
-  - type: Documentation
-    url: >-
-      https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_Sagemaker_Edge.html
-- aid: amazon-sagemaker:amazon-sagemaker-endpoints-api
-  name: Amazon SageMaker Endpoints API
-  description: Operations for managing SageMaker endpoints.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  baseURL: https://api.sagemaker.{region}.amazonaws.com
-  tags: []
-  tags_raw:
-  - Endpoints
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-endpoints-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-training-job-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-model-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-endpoint-schema.json
-  - type: SDKs
-    url: https://pypi.org/project/sagemaker/
-  - type: CodeExamples
-    url: https://github.com/aws/amazon-sagemaker-examples
-- aid: amazon-sagemaker:amazon-sagemaker-models-api
-  name: Amazon SageMaker Models API
-  description: Operations for managing SageMaker models.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  baseURL: https://api.sagemaker.{region}.amazonaws.com
-  tags:
-  - Models
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-models-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-training-job-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-model-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-endpoint-schema.json
-  - type: SDKs
-    url: https://pypi.org/project/sagemaker/
-  - type: CodeExamples
-    url: https://github.com/aws/amazon-sagemaker-examples
-- aid: amazon-sagemaker:amazon-sagemaker-notebook-instances-api
-  name: Amazon SageMaker Notebook Instances API
-  description: Operations for managing SageMaker notebook instances.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  baseURL: https://api.sagemaker.{region}.amazonaws.com
-  tags:
-  - Notebook Instances
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-notebook-instances-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-training-job-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-model-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-endpoint-schema.json
-  - type: SDKs
-    url: https://pypi.org/project/sagemaker/
-  - type: CodeExamples
-    url: https://github.com/aws/amazon-sagemaker-examples
-- aid: amazon-sagemaker:amazon-sagemaker-training-jobs-api
-  name: Amazon SageMaker Training Jobs API
-  description: Operations for managing SageMaker training jobs.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  baseURL: https://api.sagemaker.{region}.amazonaws.com
-  tags:
-  - Training Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-training-jobs-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-training-job-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-model-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-sagemaker-endpoint-schema.json
-  - type: SDKs
-    url: https://pypi.org/project/sagemaker/
-  - type: CodeExamples
-    url: https://github.com/aws/amazon-sagemaker-examples
-- aid: amazon-sagemaker:amazon-sagemaker-action-api
-  name: Amazon SageMaker Sagemaker Action API
-  description: The Sagemaker Action API from Amazon SageMaker — 5 operation(s) for sagemaker action.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Action
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-action-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-ai-benchmark-job-api
-  name: Amazon SageMaker Sagemaker Ai Benchmark Job API
-  description: >-
-    The Sagemaker Ai Benchmark Job API from Amazon SageMaker — 5 operation(s) for sagemaker ai benchmark
-    job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Ai Benchmark Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-ai-benchmark-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-ai-recommendation-job-api
-  name: Amazon SageMaker Sagemaker Ai Recommendation Job API
-  description: >-
-    The Sagemaker Ai Recommendation Job API from Amazon SageMaker — 5 operation(s) for sagemaker ai recommendation
-    job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Ai Recommendation Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-ai-recommendation-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-ai-workload-config-api
-  name: Amazon SageMaker Sagemaker Ai Workload Config API
-  description: >-
-    The Sagemaker Ai Workload Config API from Amazon SageMaker — 4 operation(s) for sagemaker ai workload
-    config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Ai Workload Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-ai-workload-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-algorithm-api
-  name: Amazon SageMaker Sagemaker Algorithm API
-  description: >-
-    The Sagemaker Algorithm API from Amazon SageMaker — 4 operation(s) for sagemaker algorithm.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Algorithm
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-algorithm-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-app-api
-  name: Amazon SageMaker Sagemaker App API
-  description: The Sagemaker App API from Amazon SageMaker — 4 operation(s) for sagemaker app.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker App
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-app-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-app-image-config-api
-  name: Amazon SageMaker Sagemaker App Image Config API
-  description: >-
-    The Sagemaker App Image Config API from Amazon SageMaker — 5 operation(s) for sagemaker app image
-    config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker App Image Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-app-image-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-artifact-api
-  name: Amazon SageMaker Sagemaker Artifact API
-  description: >-
-    The Sagemaker Artifact API from Amazon SageMaker — 5 operation(s) for sagemaker artifact.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Artifact
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-artifact-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-association-api
-  name: Amazon SageMaker Sagemaker Association API
-  description: >-
-    The Sagemaker Association API from Amazon SageMaker — 3 operation(s) for sagemaker association.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Association
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-association-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-auto-ml-job-api
-  name: Amazon SageMaker Sagemaker Auto Ml Job API
-  description: >-
-    The Sagemaker Auto Ml Job API from Amazon SageMaker — 4 operation(s) for sagemaker auto ml job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Auto Ml Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-auto-ml-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-cluster-api
-  name: Amazon SageMaker Sagemaker Cluster API
-  description: The Sagemaker Cluster API from Amazon SageMaker — 5 operation(s) for sagemaker cluster.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Cluster
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-cluster-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-cluster-node-api
-  name: Amazon SageMaker Sagemaker Cluster Node API
-  description: >-
-    The Sagemaker Cluster Node API from Amazon SageMaker — 4 operation(s) for sagemaker cluster node.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Cluster Node
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-cluster-node-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-cluster-scheduler-config-api
-  name: Amazon SageMaker Sagemaker Cluster Scheduler Config API
-  description: >-
-    The Sagemaker Cluster Scheduler Config API from Amazon SageMaker — 5 operation(s) for sagemaker cluster
-    scheduler config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Cluster Scheduler Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-cluster-scheduler-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-code-repository-api
-  name: Amazon SageMaker Sagemaker Code Repository API
-  description: >-
-    The Sagemaker Code Repository API from Amazon SageMaker — 5 operation(s) for sagemaker code repository.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Code Repository
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-code-repository-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-compilation-job-api
-  name: Amazon SageMaker Sagemaker Compilation Job API
-  description: >-
-    The Sagemaker Compilation Job API from Amazon SageMaker — 5 operation(s) for sagemaker compilation
-    job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Compilation Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-compilation-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-compute-quota-api
-  name: Amazon SageMaker Sagemaker Compute Quota API
-  description: >-
-    The Sagemaker Compute Quota API from Amazon SageMaker — 5 operation(s) for sagemaker compute quota.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Compute Quota
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-compute-quota-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-context-api
-  name: Amazon SageMaker Sagemaker Context API
-  description: The Sagemaker Context API from Amazon SageMaker — 5 operation(s) for sagemaker context.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Context
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-context-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-data-quality-job-definition-api
-  name: Amazon SageMaker Sagemaker Data Quality Job Definition API
-  description: >-
-    The Sagemaker Data Quality Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker
-    data quality job definition.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Data Quality Job Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-data-quality-job-definition-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-device-api
-  name: Amazon SageMaker Sagemaker Device API
-  description: The Sagemaker Device API from Amazon SageMaker — 5 operation(s) for sagemaker device.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Device
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-device-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-device-fleet-api
-  name: Amazon SageMaker Sagemaker Device Fleet API
-  description: >-
-    The Sagemaker Device Fleet API from Amazon SageMaker — 5 operation(s) for sagemaker device fleet.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Device Fleet
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-device-fleet-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-domain-api
-  name: Amazon SageMaker Sagemaker Domain API
-  description: The Sagemaker Domain API from Amazon SageMaker — 5 operation(s) for sagemaker domain.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Domain
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-domain-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-edge-deployment-plan-api
-  name: Amazon SageMaker Sagemaker Edge Deployment Plan API
-  description: >-
-    The Sagemaker Edge Deployment Plan API from Amazon SageMaker — 4 operation(s) for sagemaker edge deployment
-    plan.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Edge Deployment Plan
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-edge-deployment-plan-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-edge-deployment-stage-api
-  name: Amazon SageMaker Sagemaker Edge Deployment Stage API
-  description: >-
-    The Sagemaker Edge Deployment Stage API from Amazon SageMaker — 4 operation(s) for sagemaker edge
-    deployment stage.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Edge Deployment Stage
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-edge-deployment-stage-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-edge-packaging-job-api
-  name: Amazon SageMaker Sagemaker Edge Packaging Job API
-  description: >-
-    The Sagemaker Edge Packaging Job API from Amazon SageMaker — 4 operation(s) for sagemaker edge packaging
-    job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Edge Packaging Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-edge-packaging-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-endpoint-config-api
-  name: Amazon SageMaker Sagemaker Endpoint Config API
-  description: >-
-    The Sagemaker Endpoint Config API from Amazon SageMaker — 4 operation(s) for sagemaker endpoint config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Endpoint Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-endpoint-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-experiment-api
-  name: Amazon SageMaker Sagemaker Experiment API
-  description: >-
-    The Sagemaker Experiment API from Amazon SageMaker — 5 operation(s) for sagemaker experiment.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Experiment
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-experiment-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-feature-group-api
-  name: Amazon SageMaker Sagemaker Feature Group API
-  description: >-
-    The Sagemaker Feature Group API from Amazon SageMaker — 5 operation(s) for sagemaker feature group.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Feature Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-feature-group-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-flow-definition-api
-  name: Amazon SageMaker Sagemaker Flow Definition API
-  description: >-
-    The Sagemaker Flow Definition API from Amazon SageMaker — 4 operation(s) for sagemaker flow definition.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Flow Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-flow-definition-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-hub-api
-  name: Amazon SageMaker Sagemaker Hub API
-  description: The Sagemaker Hub API from Amazon SageMaker — 5 operation(s) for sagemaker hub.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Hub
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-hub-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-hub-content-api
-  name: Amazon SageMaker Sagemaker Hub Content API
-  description: >-
-    The Sagemaker Hub Content API from Amazon SageMaker — 5 operation(s) for sagemaker hub content.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Hub Content
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-hub-content-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-hub-content-reference-api
-  name: Amazon SageMaker Sagemaker Hub Content Reference API
-  description: >-
-    The Sagemaker Hub Content Reference API from Amazon SageMaker — 3 operation(s) for sagemaker hub content
-    reference.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Hub Content Reference
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-hub-content-reference-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-human-task-ui-api
-  name: Amazon SageMaker Sagemaker Human Task Ui API
-  description: >-
-    The Sagemaker Human Task Ui API from Amazon SageMaker — 4 operation(s) for sagemaker human task ui.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Human Task Ui
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-human-task-ui-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-hyper-parameter-tuning-job-api
-  name: Amazon SageMaker Sagemaker Hyper Parameter Tuning Job API
-  description: >-
-    The Sagemaker Hyper Parameter Tuning Job API from Amazon SageMaker — 5 operation(s) for sagemaker
-    hyper parameter tuning job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Hyper Parameter Tuning Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-hyper-parameter-tuning-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-image-api
-  name: Amazon SageMaker Sagemaker Image API
-  description: The Sagemaker Image API from Amazon SageMaker — 5 operation(s) for sagemaker image.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Image
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-image-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-image-version-api
-  name: Amazon SageMaker Sagemaker Image Version API
-  description: >-
-    The Sagemaker Image Version API from Amazon SageMaker — 5 operation(s) for sagemaker image version.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Image Version
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-image-version-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-inference-component-api
-  name: Amazon SageMaker Sagemaker Inference Component API
-  description: >-
-    The Sagemaker Inference Component API from Amazon SageMaker — 5 operation(s) for sagemaker inference
-    component.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Inference Component
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-inference-component-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-inference-experiment-api
-  name: Amazon SageMaker Sagemaker Inference Experiment API
-  description: >-
-    The Sagemaker Inference Experiment API from Amazon SageMaker — 7 operation(s) for sagemaker inference
-    experiment.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Inference Experiment
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-inference-experiment-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-inference-recommendations-job-api
-  name: Amazon SageMaker Sagemaker Inference Recommendations Job API
-  description: >-
-    The Sagemaker Inference Recommendations Job API from Amazon SageMaker — 4 operation(s) for sagemaker
-    inference recommendations job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Inference Recommendations Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-inference-recommendations-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-job-api
-  name: Amazon SageMaker Sagemaker Job API
-  description: The Sagemaker Job API from Amazon SageMaker — 5 operation(s) for sagemaker job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-labeling-job-api
-  name: Amazon SageMaker Sagemaker Labeling Job API
-  description: >-
-    The Sagemaker Labeling Job API from Amazon SageMaker — 5 operation(s) for sagemaker labeling job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Labeling Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-labeling-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-mlflow-app-api
-  name: Amazon SageMaker Sagemaker Mlflow App API
-  description: >-
-    The Sagemaker Mlflow App API from Amazon SageMaker — 5 operation(s) for sagemaker mlflow app.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Mlflow App
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-mlflow-app-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-mlflow-tracking-server-api
-  name: Amazon SageMaker Sagemaker Mlflow Tracking Server API
-  description: >-
-    The Sagemaker Mlflow Tracking Server API from Amazon SageMaker — 7 operation(s) for sagemaker mlflow
-    tracking server.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Mlflow Tracking Server
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-mlflow-tracking-server-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-bias-job-definition-api
-  name: Amazon SageMaker Sagemaker Model Bias Job Definition API
-  description: >-
-    The Sagemaker Model Bias Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker model
-    bias job definition.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Bias Job Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-bias-job-definition-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-card-api
-  name: Amazon SageMaker Sagemaker Model Card API
-  description: >-
-    The Sagemaker Model Card API from Amazon SageMaker — 5 operation(s) for sagemaker model card.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Card
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-card-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-card-export-job-api
-  name: Amazon SageMaker Sagemaker Model Card Export Job API
-  description: >-
-    The Sagemaker Model Card Export Job API from Amazon SageMaker — 3 operation(s) for sagemaker model
-    card export job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Card Export Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-card-export-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-explainability-job-definition-api
-  name: Amazon SageMaker Sagemaker Model Explainability Job Definition API
-  description: >-
-    The Sagemaker Model Explainability Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker
-    model explainability job definition.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Explainability Job Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-explainability-job-definition-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-package-api
-  name: Amazon SageMaker Sagemaker Model Package API
-  description: >-
-    The Sagemaker Model Package API from Amazon SageMaker — 6 operation(s) for sagemaker model package.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Package
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-package-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-package-group-api
-  name: Amazon SageMaker Sagemaker Model Package Group API
-  description: >-
-    The Sagemaker Model Package Group API from Amazon SageMaker — 4 operation(s) for sagemaker model package
-    group.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Package Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-package-group-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-package-group-policy-api
-  name: Amazon SageMaker Sagemaker Model Package Group Policy API
-  description: >-
-    The Sagemaker Model Package Group Policy API from Amazon SageMaker — 3 operation(s) for sagemaker
-    model package group policy.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Package Group Policy
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-package-group-policy-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-model-quality-job-definition-api
-  name: Amazon SageMaker Sagemaker Model Quality Job Definition API
-  description: >-
-    The Sagemaker Model Quality Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker
-    model quality job definition.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Model Quality Job Definition
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-model-quality-job-definition-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-monitoring-schedule-api
-  name: Amazon SageMaker Sagemaker Monitoring Schedule API
-  description: >-
-    The Sagemaker Monitoring Schedule API from Amazon SageMaker — 7 operation(s) for sagemaker monitoring
-    schedule.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Monitoring Schedule
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-monitoring-schedule-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-notebook-instance-lifecycle-config-api
-  name: Amazon SageMaker Sagemaker Notebook Instance Lifecycle Config API
-  description: >-
-    The Sagemaker Notebook Instance Lifecycle Config API from Amazon SageMaker — 5 operation(s) for sagemaker
-    notebook instance lifecycle config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Notebook Instance Lifecycle Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-notebook-instance-lifecycle-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-operations-api
-  name: Amazon SageMaker Sagemaker Operations API
-  description: >-
-    The Sagemaker Operations API from Amazon SageMaker — 63 operation(s) for sagemaker operations.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-operations-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-optimization-job-api
-  name: Amazon SageMaker Sagemaker Optimization Job API
-  description: >-
-    The Sagemaker Optimization Job API from Amazon SageMaker — 5 operation(s) for sagemaker optimization
-    job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Optimization Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-optimization-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-partner-app-api
-  name: Amazon SageMaker Sagemaker Partner App API
-  description: >-
-    The Sagemaker Partner App API from Amazon SageMaker — 5 operation(s) for sagemaker partner app.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Partner App
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-partner-app-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-pipeline-api
-  name: Amazon SageMaker Sagemaker Pipeline API
-  description: >-
-    The Sagemaker Pipeline API from Amazon SageMaker — 5 operation(s) for sagemaker pipeline.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Pipeline
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-pipeline-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-pipeline-execution-api
-  name: Amazon SageMaker Sagemaker Pipeline Execution API
-  description: >-
-    The Sagemaker Pipeline Execution API from Amazon SageMaker — 5 operation(s) for sagemaker pipeline
-    execution.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Pipeline Execution
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-pipeline-execution-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-processing-job-api
-  name: Amazon SageMaker Sagemaker Processing Job API
-  description: >-
-    The Sagemaker Processing Job API from Amazon SageMaker — 5 operation(s) for sagemaker processing job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Processing Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-processing-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-project-api
-  name: Amazon SageMaker Sagemaker Project API
-  description: The Sagemaker Project API from Amazon SageMaker — 5 operation(s) for sagemaker project.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Project
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-project-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-space-api
-  name: Amazon SageMaker Sagemaker Space API
-  description: The Sagemaker Space API from Amazon SageMaker — 5 operation(s) for sagemaker space.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Space
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-space-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-studio-lifecycle-config-api
-  name: Amazon SageMaker Sagemaker Studio Lifecycle Config API
-  description: >-
-    The Sagemaker Studio Lifecycle Config API from Amazon SageMaker — 4 operation(s) for sagemaker studio
-    lifecycle config.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Studio Lifecycle Config
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-studio-lifecycle-config-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-tag-api
-  name: Amazon SageMaker Sagemaker Tag API
-  description: The Sagemaker Tag API from Amazon SageMaker — 3 operation(s) for sagemaker tag.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Tag
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-tag-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-training-plan-api
-  name: Amazon SageMaker Sagemaker Training Plan API
-  description: >-
-    The Sagemaker Training Plan API from Amazon SageMaker — 3 operation(s) for sagemaker training plan.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Training Plan
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-training-plan-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-training-session-api
-  name: Amazon SageMaker Sagemaker Training Session API
-  description: >-
-    The Sagemaker Training Session API from Amazon SageMaker — 5 operation(s) for sagemaker training session.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Training Session
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-training-session-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-transform-job-api
-  name: Amazon SageMaker Sagemaker Transform Job API
-  description: >-
-    The Sagemaker Transform Job API from Amazon SageMaker — 4 operation(s) for sagemaker transform job.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Transform Job
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-transform-job-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-trial-api
-  name: Amazon SageMaker Sagemaker Trial API
-  description: The Sagemaker Trial API from Amazon SageMaker — 5 operation(s) for sagemaker trial.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Trial
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-trial-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-trial-component-api
-  name: Amazon SageMaker Sagemaker Trial Component API
-  description: >-
-    The Sagemaker Trial Component API from Amazon SageMaker — 7 operation(s) for sagemaker trial component.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Trial Component
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-trial-component-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-user-profile-api
-  name: Amazon SageMaker Sagemaker User Profile API
-  description: >-
-    The Sagemaker User Profile API from Amazon SageMaker — 5 operation(s) for sagemaker user profile.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker User Profile
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-user-profile-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-workforce-api
-  name: Amazon SageMaker Sagemaker Workforce API
-  description: >-
-    The Sagemaker Workforce API from Amazon SageMaker — 5 operation(s) for sagemaker workforce.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Workforce
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-workforce-api-openapi.yml
-- aid: amazon-sagemaker:amazon-sagemaker-workteam-api
-  name: Amazon SageMaker Sagemaker Workteam API
-  description: >-
-    The Sagemaker Workteam API from Amazon SageMaker — 5 operation(s) for sagemaker workteam.
-  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
-  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
-  tags:
-  - Sagemaker Workteam
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-sagemaker-workteam-api-openapi.yml
 common:
+- type: Idempotency
+  url: conventions/amazon-sagemaker-conventions.yml
+- type: Spectral
+  url: rules/amazon-sagemaker-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-sagemaker-rules.yml
+- type: Spectral
+  url: rules/amazon-sagemaker-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-sagemaker-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-sagemaker-data-model.yml
+- type: CLI
+  url: cli/amazon-sagemaker-cli.yml
+- type: Conventions
+  url: conventions/amazon-sagemaker-conventions.yml
+- type: Deprecation
+  url: https://docs.aws.amazon.com/sagemaker/latest/dg/doc-history.html
+- type: Lifecycle
+  url: lifecycle/amazon-sagemaker-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-sagemaker-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-sagemaker-conformance.yml
+- type: Overlay
+  url: overlays/amazon-sagemaker-endpoints-api-phrasing-overlay.yaml
+- type: LLMsTxt
+  url: llms/amazon-sagemaker-llms.txt
+- type: ToolCrosswalk
+  url: mcp/amazon-sagemaker-tool-crosswalk.yml
+- type: MCPServer
+  url: mcp/amazon-sagemaker-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-sagemaker-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-sagemaker-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-sagemaker-well-known.yml
+- type: Hosts
+  url: hosts/amazon-sagemaker-hosts.yml
+- type: IntegrationEdges
+  url: integrations/amazon-sagemaker-integration-edges.yml
+- type: Vendors
+  url: vendors/amazon-sagemaker-vendors.yml
+- type: Packages
+  url: packages/amazon-sagemaker-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: Authentication
+  url: authentication/amazon-sagemaker-authentication.yml
 - type: RateLimits
   url: rate-limits/amazon-sagemaker-rate-limits.yml
 - type: FinOps
@@ -1151,11 +222,9 @@ common:
 - type: Features
   data:
   - name: SageMaker Studio
-    description: Fully integrated development environment for ML work with notebooks, debugging, and experiment
-      tracking.
+    description: Fully integrated development environment for ML work with notebooks, debugging, and experiment tracking.
   - name: SageMaker HyperPod
-    description: Purpose-built infrastructure for distributed training that reduces foundation model training
-      time by up to 40%.
+    description: Purpose-built infrastructure for distributed training that reduces foundation model training time by up to 40%.
   - name: SageMaker JumpStart
     description: Hub providing access to foundation models, pre-built algorithms, and one-click deployment.
   - name: SageMaker Autopilot
@@ -1181,21 +250,17 @@ common:
 - type: UseCases
   data:
   - name: Generative AI Applications
-    description: Build custom generative AI applications using proprietary data with foundation model
-      fine-tuning.
+    description: Build custom generative AI applications using proprietary data with foundation model fine-tuning.
   - name: ML Model Development
-    description: Train and deploy ML models across the entire machine learning lifecycle from exploration
-      to production.
+    description: Train and deploy ML models across the entire machine learning lifecycle from exploration to production.
   - name: Data Analytics
     description: Query and analyze data across unified sources with built-in SQL analytics and data processing.
   - name: Enterprise AI Governance
     description: Manage data and AI artifacts with fine-grained security controls and compliance tooling.
   - name: Computer Vision
-    description: Build and deploy computer vision models for image classification, object detection, and
-      segmentation.
+    description: Build and deploy computer vision models for image classification, object detection, and segmentation.
   - name: Natural Language Processing
-    description: Train and deploy NLP models for text classification, entity recognition, and language
-      generation.
+    description: Train and deploy NLP models for text classification, entity recognition, and language generation.
   - name: Fraud Detection
     description: Build real-time fraud detection models with low-latency inference endpoints.
   - name: Predictive Maintenance
@@ -1248,6 +313,1655 @@ common:
   url: examples/amazon-sagemaker-training-job-example.json
 - type: Integrations
   url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-sagemaker-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-sagemaker-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-sagemaker-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-sagemaker-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-sagemaker-ai-preferences.yml
+- type: DataLicense
+  url: data-license/amazon-sagemaker-data-license.yml
+apis:
+- name: Amazon SageMaker Runtime API
+  description: The Amazon SageMaker AI runtime API for invoking deployed model endpoints to get real-time inference predictions.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
+  tags:
+  - Inference
+  - Runtime
+  - Machine Learning
+  tags_raw:
+  - Inference
+  - Runtime
+  - Machine Learning
+  - Machine-Learning
+  properties:
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  aid: amazon-sagemaker:amazon-sagemaker-runtime-api
+- name: Amazon SageMaker Feature Store Runtime API
+  description: Data plane API operations for the Amazon SageMaker Feature Store supporting put, delete, and retrieve operations for ML features.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Feature_Store_Runtime.html
+  baseURL: https://featurestore-runtime.sagemaker.{region}.amazonaws.com
+  tags:
+  - Feature Store
+  - Machine Learning
+  - Data
+  tags_raw:
+  - Feature Store
+  - Machine Learning
+  - Data
+  - Machine-Learning
+  properties:
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Feature_Store_Runtime.html
+  aid: amazon-sagemaker:amazon-sagemaker-feature-store-runtime-api
+- name: Amazon SageMaker Metrics Service API
+  description: Data plane API operations for Amazon SageMaker Metrics for putting and retrieving metrics related to training runs.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Metrics_Service.html
+  baseURL: https://metrics.sagemaker.{region}.amazonaws.com
+  tags:
+  - Metrics
+  - Training
+  - Machine Learning
+  tags_raw:
+  - Metrics
+  - Training
+  - Machine Learning
+  - Machine-Learning
+  properties:
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_Metrics_Service.html
+  aid: amazon-sagemaker:amazon-sagemaker-metrics-service-api
+- name: Amazon SageMaker Geospatial API
+  description: APIs for creating and managing Amazon SageMaker geospatial capabilities including earth observation jobs and vector enrichment
+    jobs.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_geospatial_capabilities.html
+  baseURL: https://sagemaker-geospatial.{region}.amazonaws.com
+  tags:
+  - Geospatial
+  - Machine Learning
+  - Amazon Web Services
+  tags_raw:
+  - Geospatial
+  - Machine Learning
+  - AWS
+  - Machine-Learning
+  properties:
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_SageMaker_geospatial_capabilities.html
+  aid: amazon-sagemaker:amazon-sagemaker-geospatial-api
+- name: Amazon SageMaker Edge Manager API
+  description: SageMaker Edge Manager dataplane service for communicating with active edge agents running ML models on edge devices.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_Sagemaker_Edge.html
+  baseURL: https://edge.sagemaker.{region}.amazonaws.com
+  tags:
+  - Edge
+  - IoT
+  - Machine Learning
+  tags_raw:
+  - Edge
+  - IoT
+  - Machine Learning
+  - Machine-Learning
+  properties:
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_Operations_Amazon_Sagemaker_Edge.html
+  aid: amazon-sagemaker:amazon-sagemaker-edge-manager-api
+- aid: amazon-sagemaker:amazon-sagemaker-endpoints-api
+  name: Amazon SageMaker Endpoints API
+  description: Operations for managing SageMaker endpoints.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags: []
+  tags_raw:
+  - Endpoints
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-endpoints-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-training-job-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-model-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-endpoint-schema.json
+  - type: SDKs
+    url: https://pypi.org/project/sagemaker/
+  - type: CodeExamples
+    url: https://github.com/aws/amazon-sagemaker-examples
+- aid: amazon-sagemaker:amazon-sagemaker-models-api
+  name: Amazon SageMaker Models API
+  description: Operations for managing SageMaker models.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Models
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-models-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-training-job-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-model-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-endpoint-schema.json
+  - type: SDKs
+    url: https://pypi.org/project/sagemaker/
+  - type: CodeExamples
+    url: https://github.com/aws/amazon-sagemaker-examples
+- aid: amazon-sagemaker:amazon-sagemaker-notebook-instances-api
+  name: Amazon SageMaker Notebook Instances API
+  description: Operations for managing SageMaker notebook instances.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Notebook Instances
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-notebook-instances-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-training-job-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-model-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-endpoint-schema.json
+  - type: SDKs
+    url: https://pypi.org/project/sagemaker/
+  - type: CodeExamples
+    url: https://github.com/aws/amazon-sagemaker-examples
+- aid: amazon-sagemaker:amazon-sagemaker-training-jobs-api
+  name: Amazon SageMaker Training Jobs API
+  description: Operations for managing SageMaker training jobs.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Training Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-training-jobs-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/sagemaker/latest/APIReference/Welcome.html
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-notebook-instance-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-training-job-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-model-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-endpoint-schema.json
+  - type: SDKs
+    url: https://pypi.org/project/sagemaker/
+  - type: CodeExamples
+    url: https://github.com/aws/amazon-sagemaker-examples
+- aid: amazon-sagemaker:amazon-sagemaker-action-api
+  name: Amazon SageMaker Sagemaker Action API
+  description: The Sagemaker Action API from Amazon SageMaker — 5 operation(s) for sagemaker action.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Action
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-action-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-action-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-actions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-actions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-action-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-ai-benchmark-job-api
+  name: Amazon SageMaker Sagemaker Ai Benchmark Job API
+  description: The Sagemaker Ai Benchmark Job API from Amazon SageMaker — 5 operation(s) for sagemaker ai benchmark job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Ai Benchmark Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-ai-benchmark-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-aibenchmark-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-aibenchmark-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-aibenchmark-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-aibenchmark-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-aibenchmark-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-aibenchmark-job-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-ai-recommendation-job-api
+  name: Amazon SageMaker Sagemaker Ai Recommendation Job API
+  description: The Sagemaker Ai Recommendation Job API from Amazon SageMaker — 5 operation(s) for sagemaker ai recommendation job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Ai Recommendation Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-ai-recommendation-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-airecommendation-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-airecommendation-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-airecommendation-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-airecommendation-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-airecommendation-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-airecommendation-job-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-ai-workload-config-api
+  name: Amazon SageMaker Sagemaker Ai Workload Config API
+  description: The Sagemaker Ai Workload Config API from Amazon SageMaker — 4 operation(s) for sagemaker ai workload config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Ai Workload Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-ai-workload-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-aiworkload-configs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-aiworkload-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-aiworkload-config-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-aiworkload-configs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-aiworkload-config-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-aiworkload-config-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-algorithm-api
+  name: Amazon SageMaker Sagemaker Algorithm API
+  description: The Sagemaker Algorithm API from Amazon SageMaker — 4 operation(s) for sagemaker algorithm.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Algorithm
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-algorithm-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-algorithm-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-algorithms-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-algorithm-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-algorithms-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-algorithm-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-algorithm-input-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-app-api
+  name: Amazon SageMaker Sagemaker App API
+  description: The Sagemaker App API from Amazon SageMaker — 4 operation(s) for sagemaker app.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker App
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-app-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-app-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-apps-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-apps-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-app-image-config-api
+  name: Amazon SageMaker Sagemaker App Image Config API
+  description: The Sagemaker App Image Config API from Amazon SageMaker — 5 operation(s) for sagemaker app image config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker App Image Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-app-image-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-app-image-configs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-app-image-config-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-app-image-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-app-image-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-app-image-configs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-app-image-config-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-artifact-api
+  name: Amazon SageMaker Sagemaker Artifact API
+  description: The Sagemaker Artifact API from Amazon SageMaker — 5 operation(s) for sagemaker artifact.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Artifact
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-artifact-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-artifacts-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-artifact-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-artifact-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-artifact-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-artifacts-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-artifact-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-association-api
+  name: Amazon SageMaker Sagemaker Association API
+  description: The Sagemaker Association API from Amazon SageMaker — 3 operation(s) for sagemaker association.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Association
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-association-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-associations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-add-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-associations-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-add-association-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-association-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-auto-ml-job-api
+  name: Amazon SageMaker Sagemaker Auto Ml Job API
+  description: The Sagemaker Auto Ml Job API from Amazon SageMaker — 4 operation(s) for sagemaker auto ml job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Auto Ml Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-auto-ml-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-auto-mljob-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-auto-mljob-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-auto-mljobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-auto-mljobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-auto-mljob-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-auto-mljob-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-cluster-api
+  name: Amazon SageMaker Sagemaker Cluster API
+  description: The Sagemaker Cluster API from Amazon SageMaker — 5 operation(s) for sagemaker cluster.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Cluster
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-cluster-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-cluster-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-clusters-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-cluster-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-cluster-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-clusters-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-cluster-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-cluster-node-api
+  name: Amazon SageMaker Sagemaker Cluster Node API
+  description: The Sagemaker Cluster Node API from Amazon SageMaker — 4 operation(s) for sagemaker cluster node.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Cluster Node
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-cluster-node-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-cluster-nodes-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-batch-add-cluster-nodes-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-batch-delete-cluster-nodes-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-batch-add-cluster-nodes-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-batch-delete-cluster-nodes-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-cluster-node-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-cluster-scheduler-config-api
+  name: Amazon SageMaker Sagemaker Cluster Scheduler Config API
+  description: The Sagemaker Cluster Scheduler Config API from Amazon SageMaker — 5 operation(s) for sagemaker cluster scheduler config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Cluster Scheduler Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-cluster-scheduler-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-cluster-scheduler-config-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-cluster-scheduler-configs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-cluster-scheduler-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-cluster-scheduler-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-cluster-scheduler-configs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-cluster-scheduler-config-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-code-repository-api
+  name: Amazon SageMaker Sagemaker Code Repository API
+  description: The Sagemaker Code Repository API from Amazon SageMaker — 5 operation(s) for sagemaker code repository.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Code Repository
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-code-repository-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-code-repositories-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-code-repositories-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-code-repository-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-code-repository-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-code-repository-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-code-repository-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-compilation-job-api
+  name: Amazon SageMaker Sagemaker Compilation Job API
+  description: The Sagemaker Compilation Job API from Amazon SageMaker — 5 operation(s) for sagemaker compilation job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Compilation Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-compilation-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-compilation-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-compilation-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-compilation-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-compilation-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-compilation-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-compilation-job-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-compute-quota-api
+  name: Amazon SageMaker Sagemaker Compute Quota API
+  description: The Sagemaker Compute Quota API from Amazon SageMaker — 5 operation(s) for sagemaker compute quota.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Compute Quota
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-compute-quota-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-compute-quota-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-compute-quotas-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-compute-quota-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-compute-quota-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-compute-quotas-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-compute-quota-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-context-api
+  name: Amazon SageMaker Sagemaker Context API
+  description: The Sagemaker Context API from Amazon SageMaker — 5 operation(s) for sagemaker context.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Context
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-context-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-contexts-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-context-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-context-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-context-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-contexts-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-context-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-data-quality-job-definition-api
+  name: Amazon SageMaker Sagemaker Data Quality Job Definition API
+  description: The Sagemaker Data Quality Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker data quality job definition.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Data Quality Job Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-data-quality-job-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-data-quality-job-definitions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-data-quality-job-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-data-quality-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-data-quality-job-definitions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-data-quality-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-data-quality-job-definition-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-device-api
+  name: Amazon SageMaker Sagemaker Device API
+  description: The Sagemaker Device API from Amazon SageMaker — 5 operation(s) for sagemaker device.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Device
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-device-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-device-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-devices-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-register-devices-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-device-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-devices-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-devices-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-device-fleet-api
+  name: Amazon SageMaker Sagemaker Device Fleet API
+  description: The Sagemaker Device Fleet API from Amazon SageMaker — 5 operation(s) for sagemaker device fleet.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Device Fleet
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-device-fleet-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-device-fleets-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-device-fleet-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-device-fleet-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-device-fleet-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-device-fleets-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-device-fleet-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-domain-api
+  name: Amazon SageMaker Sagemaker Domain API
+  description: The Sagemaker Domain API from Amazon SageMaker — 5 operation(s) for sagemaker domain.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Domain
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-domain-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-domain-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-domain-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-domain-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-domains-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-domains-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-domain-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-edge-deployment-plan-api
+  name: Amazon SageMaker Sagemaker Edge Deployment Plan API
+  description: The Sagemaker Edge Deployment Plan API from Amazon SageMaker — 4 operation(s) for sagemaker edge deployment plan.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Edge Deployment Plan
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-edge-deployment-plan-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-edge-deployment-plan-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-edge-deployment-plans-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-edge-deployment-plan-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-edge-deployment-plan-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-edge-deployment-plans-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-edge-deployment-plan-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-edge-deployment-stage-api
+  name: Amazon SageMaker Sagemaker Edge Deployment Stage API
+  description: The Sagemaker Edge Deployment Stage API from Amazon SageMaker — 4 operation(s) for sagemaker edge deployment stage.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Edge Deployment Stage
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-edge-deployment-stage-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-edge-deployment-stage-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-edge-deployment-stage-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-start-edge-deployment-stage-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-edge-deployment-stage-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-edge-packaging-job-api
+  name: Amazon SageMaker Sagemaker Edge Packaging Job API
+  description: The Sagemaker Edge Packaging Job API from Amazon SageMaker — 4 operation(s) for sagemaker edge packaging job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Edge Packaging Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-edge-packaging-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-edge-packaging-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-edge-packaging-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-edge-packaging-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-edge-packaging-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-edge-packaging-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-edge-packaging-job-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-endpoint-config-api
+  name: Amazon SageMaker Sagemaker Endpoint Config API
+  description: The Sagemaker Endpoint Config API from Amazon SageMaker — 4 operation(s) for sagemaker endpoint config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Endpoint Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-endpoint-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-endpoint-config-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-endpoint-config-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-endpoint-configs-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-endpoint-configs-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-endpoint-config-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-endpoint-config-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-experiment-api
+  name: Amazon SageMaker Sagemaker Experiment API
+  description: The Sagemaker Experiment API from Amazon SageMaker — 5 operation(s) for sagemaker experiment.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Experiment
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-experiment-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-experiments-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-experiment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-experiment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-experiment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-experiments-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-experiment-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-feature-group-api
+  name: Amazon SageMaker Sagemaker Feature Group API
+  description: The Sagemaker Feature Group API from Amazon SageMaker — 5 operation(s) for sagemaker feature group.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Feature Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-feature-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-feature-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-feature-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-feature-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-record-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-put-record-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-get-record-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-flow-definition-api
+  name: Amazon SageMaker Sagemaker Flow Definition API
+  description: The Sagemaker Flow Definition API from Amazon SageMaker — 4 operation(s) for sagemaker flow definition.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Flow Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-flow-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-flow-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-flow-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-flow-definitions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-flow-definitions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-flow-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-flow-definition-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-hub-api
+  name: Amazon SageMaker Sagemaker Hub API
+  description: The Sagemaker Hub API from Amazon SageMaker — 5 operation(s) for sagemaker hub.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Hub
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-hub-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-hubs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-hub-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-hub-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-hub-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-hubs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-hub-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-hub-content-api
+  name: Amazon SageMaker Sagemaker Hub Content API
+  description: The Sagemaker Hub Content API from Amazon SageMaker — 5 operation(s) for sagemaker hub content.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Hub Content
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-hub-content-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-hub-content-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-import-hub-content-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-hub-content-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-hub-contents-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-hub-content-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-hub-content-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-hub-content-reference-api
+  name: Amazon SageMaker Sagemaker Hub Content Reference API
+  description: The Sagemaker Hub Content Reference API from Amazon SageMaker — 3 operation(s) for sagemaker hub content reference.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Hub Content Reference
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-hub-content-reference-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-hub-content-reference-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-hub-content-reference-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-human-task-ui-api
+  name: Amazon SageMaker Sagemaker Human Task Ui API
+  description: The Sagemaker Human Task Ui API from Amazon SageMaker — 4 operation(s) for sagemaker human task ui.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Human Task Ui
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-human-task-ui-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-human-task-uis-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-human-task-ui-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-human-task-ui-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-human-task-uis-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-human-task-ui-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-human-task-ui-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-hyper-parameter-tuning-job-api
+  name: Amazon SageMaker Sagemaker Hyper Parameter Tuning Job API
+  description: The Sagemaker Hyper Parameter Tuning Job API from Amazon SageMaker — 5 operation(s) for sagemaker hyper parameter tuning job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Hyper Parameter Tuning Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-hyper-parameter-tuning-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-hyper-parameter-tuning-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-hyper-parameter-tuning-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-hyper-parameter-tuning-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-hyper-parameter-tuning-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-hyper-parameter-tuning-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-hyper-parameter-tuning-job-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-image-api
+  name: Amazon SageMaker Sagemaker Image API
+  description: The Sagemaker Image API from Amazon SageMaker — 5 operation(s) for sagemaker image.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Image
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-image-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-images-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-image-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-image-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-image-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-images-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-image-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-image-version-api
+  name: Amazon SageMaker Sagemaker Image Version API
+  description: The Sagemaker Image Version API from Amazon SageMaker — 5 operation(s) for sagemaker image version.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Image Version
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-image-version-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-image-version-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-image-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-image-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-image-versions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-image-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-image-versions-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-inference-component-api
+  name: Amazon SageMaker Sagemaker Inference Component API
+  description: The Sagemaker Inference Component API from Amazon SageMaker — 5 operation(s) for sagemaker inference component.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Inference Component
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-inference-component-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-components-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-inference-component-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-inference-component-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-inference-component-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-components-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-inference-component-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-inference-experiment-api
+  name: Amazon SageMaker Sagemaker Inference Experiment API
+  description: The Sagemaker Inference Experiment API from Amazon SageMaker — 7 operation(s) for sagemaker inference experiment.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Inference Experiment
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-inference-experiment-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-inference-experiment-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-inference-experiment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-experiments-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-inference-experiment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-inference-experiment-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-experiments-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-inference-recommendations-job-api
+  name: Amazon SageMaker Sagemaker Inference Recommendations Job API
+  description: The Sagemaker Inference Recommendations Job API from Amazon SageMaker — 4 operation(s) for sagemaker inference recommendations
+    job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Inference Recommendations Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-inference-recommendations-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-inference-recommendations-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-recommendations-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-inference-recommendations-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-inference-recommendations-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-inference-recommendations-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-inference-recommendations-job-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-job-api
+  name: Amazon SageMaker Sagemaker Job API
+  description: The Sagemaker Job API from Amazon SageMaker — 5 operation(s) for sagemaker job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-job-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-labeling-job-api
+  name: Amazon SageMaker Sagemaker Labeling Job API
+  description: The Sagemaker Labeling Job API from Amazon SageMaker — 5 operation(s) for sagemaker labeling job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Labeling Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-labeling-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-labeling-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-labeling-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-labeling-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-labeling-jobs-for-workteam-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-labeling-jobs-for-workteam-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-labeling-jobs-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-mlflow-app-api
+  name: Amazon SageMaker Sagemaker Mlflow App API
+  description: The Sagemaker Mlflow App API from Amazon SageMaker — 5 operation(s) for sagemaker mlflow app.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Mlflow App
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-mlflow-app-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-mlflow-app-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-mlflow-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-mlflow-apps-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-mlflow-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-mlflow-apps-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-mlflow-app-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-mlflow-tracking-server-api
+  name: Amazon SageMaker Sagemaker Mlflow Tracking Server API
+  description: The Sagemaker Mlflow Tracking Server API from Amazon SageMaker — 7 operation(s) for sagemaker mlflow tracking server.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Mlflow Tracking Server
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-mlflow-tracking-server-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-mlflow-tracking-server-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-mlflow-tracking-server-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-mlflow-tracking-servers-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-mlflow-tracking-server-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-mlflow-tracking-servers-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-mlflow-tracking-server-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-bias-job-definition-api
+  name: Amazon SageMaker Sagemaker Model Bias Job Definition API
+  description: The Sagemaker Model Bias Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker model bias job definition.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Bias Job Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-bias-job-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-bias-job-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-bias-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-bias-job-definitions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-bias-job-definitions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-bias-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-model-bias-job-definition-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-card-api
+  name: Amazon SageMaker Sagemaker Model Card API
+  description: The Sagemaker Model Card API from Amazon SageMaker — 5 operation(s) for sagemaker model card.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Card
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-card-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-card-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-cards-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-card-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-card-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-model-card-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-cards-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-card-export-job-api
+  name: Amazon SageMaker Sagemaker Model Card Export Job API
+  description: The Sagemaker Model Card Export Job API from Amazon SageMaker — 3 operation(s) for sagemaker model card export job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Card Export Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-card-export-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-card-export-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-card-export-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-card-export-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-card-export-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-card-export-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-card-export-job-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-explainability-job-definition-api
+  name: Amazon SageMaker Sagemaker Model Explainability Job Definition API
+  description: The Sagemaker Model Explainability Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker model explainability
+    job definition.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Explainability Job Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-explainability-job-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-explainability-job-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-explainability-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-explainability-job-definitions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-explainability-job-definitions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-explainability-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-model-explainability-job-definition-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-package-api
+  name: Amazon SageMaker Sagemaker Model Package API
+  description: The Sagemaker Model Package API from Amazon SageMaker — 6 operation(s) for sagemaker model package.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Package
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-package-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-package-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-package-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-model-package-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-packages-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-package-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-batch-describe-model-package-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-package-group-api
+  name: Amazon SageMaker Sagemaker Model Package Group API
+  description: The Sagemaker Model Package Group API from Amazon SageMaker — 4 operation(s) for sagemaker model package group.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Package Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-package-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-package-groups-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-package-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-package-group-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-package-groups-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-package-group-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-package-group-input-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-package-group-policy-api
+  name: Amazon SageMaker Sagemaker Model Package Group Policy API
+  description: The Sagemaker Model Package Group Policy API from Amazon SageMaker — 3 operation(s) for sagemaker model package group policy.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Package Group Policy
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-package-group-policy-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-put-model-package-group-policy-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-get-model-package-group-policy-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-model-package-group-policy-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-put-model-package-group-policy-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-get-model-package-group-policy-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-model-quality-job-definition-api
+  name: Amazon SageMaker Sagemaker Model Quality Job Definition API
+  description: The Sagemaker Model Quality Job Definition API from Amazon SageMaker — 4 operation(s) for sagemaker model quality job definition.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Model Quality Job Definition
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-model-quality-job-definition-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-quality-job-definitions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-quality-job-definition-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-model-quality-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-model-quality-job-definitions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-model-quality-job-definition-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-model-quality-job-definition-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-monitoring-schedule-api
+  name: Amazon SageMaker Sagemaker Monitoring Schedule API
+  description: The Sagemaker Monitoring Schedule API from Amazon SageMaker — 7 operation(s) for sagemaker monitoring schedule.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Monitoring Schedule
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-monitoring-schedule-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-monitoring-schedules-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-monitoring-schedule-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-monitoring-schedule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-monitoring-schedules-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-monitoring-schedule-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-monitoring-schedule-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-notebook-instance-lifecycle-config-api
+  name: Amazon SageMaker Sagemaker Notebook Instance Lifecycle Config API
+  description: The Sagemaker Notebook Instance Lifecycle Config API from Amazon SageMaker — 5 operation(s) for sagemaker notebook instance lifecycle
+    config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Notebook Instance Lifecycle Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-notebook-instance-lifecycle-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-notebook-instance-lifecycle-configs-input-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-operations-api
+  name: Amazon SageMaker Sagemaker Operations API
+  description: The Sagemaker Operations API from Amazon SageMaker — 63 operation(s) for sagemaker operations.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-invoke-endpoint-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-invoke-endpoint-with-response-stream-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-auto-mljob-v2-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-search-training-plan-offerings-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-invoke-endpoint-async-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-monitoring-executions-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-optimization-job-api
+  name: Amazon SageMaker Sagemaker Optimization Job API
+  description: The Sagemaker Optimization Job API from Amazon SageMaker — 5 operation(s) for sagemaker optimization job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Optimization Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-optimization-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-optimization-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-optimization-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-optimization-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-optimization-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-optimization-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-optimization-job-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-partner-app-api
+  name: Amazon SageMaker Sagemaker Partner App API
+  description: The Sagemaker Partner App API from Amazon SageMaker — 5 operation(s) for sagemaker partner app.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Partner App
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-partner-app-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-partner-app-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-partner-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-partner-app-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-partner-apps-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-partner-apps-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-partner-app-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-pipeline-api
+  name: Amazon SageMaker Sagemaker Pipeline API
+  description: The Sagemaker Pipeline API from Amazon SageMaker — 5 operation(s) for sagemaker pipeline.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Pipeline
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-pipeline-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-pipeline-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-pipelines-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-pipelines-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-pipeline-execution-api
+  name: Amazon SageMaker Sagemaker Pipeline Execution API
+  description: The Sagemaker Pipeline Execution API from Amazon SageMaker — 5 operation(s) for sagemaker pipeline execution.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Pipeline Execution
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-pipeline-execution-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-pipeline-execution-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-start-pipeline-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-pipeline-executions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-pipeline-executions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-pipeline-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-stop-pipeline-execution-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-processing-job-api
+  name: Amazon SageMaker Sagemaker Processing Job API
+  description: The Sagemaker Processing Job API from Amazon SageMaker — 5 operation(s) for sagemaker processing job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Processing Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-processing-job-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-processing-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-processing-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-processing-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-processing-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-processing-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-processing-job-response-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-project-api
+  name: Amazon SageMaker Sagemaker Project API
+  description: The Sagemaker Project API from Amazon SageMaker — 5 operation(s) for sagemaker project.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Project
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-project-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-project-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-projects-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-project-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-project-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-projects-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-project-output-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-space-api
+  name: Amazon SageMaker Sagemaker Space API
+  description: The Sagemaker Space API from Amazon SageMaker — 5 operation(s) for sagemaker space.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Space
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-space-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-space-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-spaces-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-space-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-update-space-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-spaces-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-space-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-studio-lifecycle-config-api
+  name: Amazon SageMaker Sagemaker Studio Lifecycle Config API
+  description: The Sagemaker Studio Lifecycle Config API from Amazon SageMaker — 4 operation(s) for sagemaker studio lifecycle config.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Studio Lifecycle Config
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-studio-lifecycle-config-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-studio-lifecycle-configs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-studio-lifecycle-config-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-create-studio-lifecycle-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-studio-lifecycle-configs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-describe-studio-lifecycle-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-studio-lifecycle-config-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-tag-api
+  name: Amazon SageMaker Sagemaker Tag API
+  description: The Sagemaker Tag API from Amazon SageMaker — 3 operation(s) for sagemaker tag.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Tag
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-tag-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-add-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-list-tags-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-delete-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-sagemaker-untag-resource-request-schema.json
+- aid: amazon-sagemaker:amazon-sagemaker-training-plan-api
+  name: Amazon SageMaker Sagemaker Training Plan API
+  description: The Sagemaker Training Plan API from Amazon SageMaker — 3 operation(s) for sagemaker training plan.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Training Plan
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-training-plan-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-training-session-api
+  name: Amazon SageMaker Sagemaker Training Session API
+  description: The Sagemaker Training Session API from Amazon SageMaker — 5 operation(s) for sagemaker training session.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Training Session
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-training-session-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-transform-job-api
+  name: Amazon SageMaker Sagemaker Transform Job API
+  description: The Sagemaker Transform Job API from Amazon SageMaker — 4 operation(s) for sagemaker transform job.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Transform Job
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-transform-job-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-trial-api
+  name: Amazon SageMaker Sagemaker Trial API
+  description: The Sagemaker Trial API from Amazon SageMaker — 5 operation(s) for sagemaker trial.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Trial
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-trial-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-trial-component-api
+  name: Amazon SageMaker Sagemaker Trial Component API
+  description: The Sagemaker Trial Component API from Amazon SageMaker — 7 operation(s) for sagemaker trial component.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Trial Component
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-trial-component-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-user-profile-api
+  name: Amazon SageMaker Sagemaker User Profile API
+  description: The Sagemaker User Profile API from Amazon SageMaker — 5 operation(s) for sagemaker user profile.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker User Profile
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-user-profile-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-workforce-api
+  name: Amazon SageMaker Sagemaker Workforce API
+  description: The Sagemaker Workforce API from Amazon SageMaker — 5 operation(s) for sagemaker workforce.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Workforce
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-workforce-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-workteam-api
+  name: Amazon SageMaker Sagemaker Workteam API
+  description: The Sagemaker Workteam API from Amazon SageMaker — 5 operation(s) for sagemaker workteam.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Workteam
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-workteam-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-cluster-extension-api
+  name: Amazon SageMaker Sagemaker Cluster Extension API
+  description: The Sagemaker Cluster Extension API from Amazon SageMaker — 5 operation(s) for sagemaker cluster extension.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://api.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Cluster Extension
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-cluster-extension-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-earth-observation-jobs-api
+  name: Amazon SageMaker Sagemaker Earth Observation Jobs API
+  description: The Sagemaker Earth Observation Jobs API from Amazon SageMaker — 3 operation(s) for sagemaker earth observation jobs.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Earth Observation Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-earth-observation-jobs-api-openapi.yml
+- aid: amazon-sagemaker:amazon-sagemaker-vector-enrichment-jobs-api
+  name: Amazon SageMaker Sagemaker Vector Enrichment Jobs API
+  description: The Sagemaker Vector Enrichment Jobs API from Amazon SageMaker — 3 operation(s) for sagemaker vector enrichment jobs.
+  humanURL: https://docs.aws.amazon.com/sagemaker/latest/dg/API_runtime_InvokeEndpoint.html
+  baseURL: https://runtime.sagemaker.{region}.amazonaws.com
+  tags:
+  - Sagemaker Vector Enrichment Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-sagemaker-vector-enrichment-jobs-api-openapi.yml
 maintainer: Kin Lane
 integrations:
 - name: Partner Programs
@@ -1260,3 +1974,8 @@ integrations:
 - name: co-sell with AWS
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 8
+  pass: local-v6

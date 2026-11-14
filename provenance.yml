@@ -5,6 +5,9 @@ artifacts:
   agentic-access/amazon-sagemaker-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-sagemaker-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/amazon-sagemaker-audit-endpoint-fleet-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -29,9 +32,21 @@ artifacts:
   arazzo/amazon-sagemaker-train-then-deploy-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+  authentication/amazon-sagemaker-authentication.yml:
+    method: derived
+    evidence: declared in the artifact
   capabilities/amazon-sagemaker-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-sagemaker-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-sagemaker-endpoints-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-sagemaker-endpoints-api
@@ -62,6 +77,27 @@ artifacts:
   collections/amazon-sagemaker.postman_collection.json:
     method: derived
     evidence: openapi/amazon-sagemaker
+  compliance/amazon-sagemaker-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-sagemaker-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-sagemaker-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-sagemaker-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-sagemaker-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-sagemaker-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-sagemaker-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/amazon-sagemaker-createendpoint-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -122,6 +158,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-sagemaker-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -131,7 +170,943 @@ artifacts:
   json-ld/amazon-sagemaker-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-sagemaker-add-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-add-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-add-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-batch-add-cluster-nodes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-batch-add-cluster-nodes-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-batch-delete-cluster-nodes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-batch-delete-cluster-nodes-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-batch-describe-model-package-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-action-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-aibenchmark-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-aibenchmark-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-airecommendation-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-airecommendation-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-aiworkload-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-aiworkload-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-algorithm-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-algorithm-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-app-image-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-artifact-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-auto-mljob-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-auto-mljob-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-cluster-scheduler-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-code-repository-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-code-repository-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-compilation-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-compilation-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-compute-quota-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-context-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-data-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-device-fleet-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-domain-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-domain-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-edge-deployment-plan-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-edge-deployment-stage-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-edge-packaging-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-endpoint-config-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-endpoint-config-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-feature-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-flow-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-flow-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-hub-content-reference-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-hub-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-human-task-ui-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-human-task-ui-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-hyper-parameter-tuning-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-hyper-parameter-tuning-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-image-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-image-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-inference-component-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-inference-component-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-inference-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-inference-recommendations-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-inference-recommendations-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-labeling-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-mlflow-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-mlflow-tracking-server-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-bias-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-card-export-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-card-export-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-card-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-explainability-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-package-group-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-package-group-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-package-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-model-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-monitoring-schedule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-monitoring-schedule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-optimization-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-optimization-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-partner-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-pipeline-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-processing-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-processing-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-project-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-project-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-space-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-create-studio-lifecycle-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-artifact-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-association-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-data-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-device-fleet-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-edge-deployment-plan-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-edge-deployment-stage-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-endpoint-config-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-flow-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-hub-content-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-hyper-parameter-tuning-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-mlflow-tracking-server-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-model-bias-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-model-explainability-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-model-package-group-policy-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-model-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-optimization-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-record-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-space-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-studio-lifecycle-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-delete-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-action-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-action-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-aibenchmark-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-airecommendation-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-aiworkload-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-aiworkload-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-algorithm-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-algorithm-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-app-image-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-app-image-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-app-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-artifact-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-auto-mljob-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-auto-mljob-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-auto-mljob-v2-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-cluster-node-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-cluster-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-cluster-scheduler-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-code-repository-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-compilation-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-compilation-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-compute-quota-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-context-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-context-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-data-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-data-quality-job-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-device-fleet-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-device-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-device-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-domain-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-edge-deployment-plan-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-edge-deployment-plan-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-edge-packaging-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-edge-packaging-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-endpoint-config-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-experiment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-feature-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-flow-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-hub-content-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-hub-content-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-hub-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-human-task-ui-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-human-task-ui-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-hyper-parameter-tuning-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-image-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-image-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-image-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-image-version-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-inference-component-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-inference-experiment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-inference-recommendations-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-inference-recommendations-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-labeling-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-mlflow-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-mlflow-app-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-mlflow-tracking-server-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-bias-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-bias-job-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-card-export-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-card-export-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-card-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-card-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-explainability-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-explainability-job-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-package-group-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-package-group-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-package-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-package-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-quality-job-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-model-quality-job-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-monitoring-schedule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-optimization-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-partner-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-partner-app-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-pipeline-execution-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-pipeline-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-pipeline-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-processing-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-processing-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-project-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-space-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-studio-lifecycle-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-describe-studio-lifecycle-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-sagemaker-endpoint-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-get-model-package-group-policy-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-get-model-package-group-policy-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-get-record-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-import-hub-content-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-invoke-endpoint-async-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-invoke-endpoint-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-invoke-endpoint-with-response-stream-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-actions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-actions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-aibenchmark-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-aibenchmark-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-airecommendation-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-airecommendation-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-aiworkload-configs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-aiworkload-configs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-algorithms-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-algorithms-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-app-image-configs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-app-image-configs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-apps-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-apps-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-artifacts-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-artifacts-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-associations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-associations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-auto-mljobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-auto-mljobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-cluster-nodes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-cluster-scheduler-configs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-cluster-scheduler-configs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-clusters-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-clusters-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-code-repositories-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-code-repositories-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-compilation-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-compilation-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-compute-quotas-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-compute-quotas-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-contexts-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-contexts-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-data-quality-job-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-data-quality-job-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-device-fleets-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-device-fleets-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-devices-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-devices-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-domains-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-domains-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-edge-deployment-plans-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-edge-deployment-plans-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-edge-packaging-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-edge-packaging-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-endpoint-configs-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-endpoint-configs-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-experiments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-experiments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-feature-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-flow-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-flow-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-hub-contents-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-hubs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-hubs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-human-task-uis-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-human-task-uis-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-hyper-parameter-tuning-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-hyper-parameter-tuning-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-image-versions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-image-versions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-images-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-images-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-components-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-components-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-experiments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-experiments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-recommendations-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-inference-recommendations-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-labeling-jobs-for-workteam-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-labeling-jobs-for-workteam-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-labeling-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-labeling-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-mlflow-apps-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-mlflow-apps-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-mlflow-tracking-servers-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-mlflow-tracking-servers-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-bias-job-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-bias-job-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-card-export-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-card-export-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-cards-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-cards-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-explainability-job-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-explainability-job-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-package-groups-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-package-groups-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-packages-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-quality-job-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-model-quality-job-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-monitoring-executions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-monitoring-schedules-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-monitoring-schedules-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-notebook-instance-lifecycle-configs-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-optimization-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-optimization-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-partner-apps-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-partner-apps-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-pipeline-executions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-pipeline-executions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-pipelines-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-pipelines-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-processing-jobs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-processing-jobs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-projects-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-projects-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-spaces-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-spaces-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-studio-lifecycle-configs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-studio-lifecycle-configs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-list-tags-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-sagemaker-model-schema.json:
@@ -143,6 +1118,51 @@ artifacts:
   json-schema/amazon-sagemaker-notebookinstance-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-sagemaker-put-model-package-group-policy-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-put-model-package-group-policy-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-put-record-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-register-devices-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-search-training-plan-offerings-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-start-edge-deployment-stage-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-start-pipeline-execution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-aibenchmark-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-airecommendation-job-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-edge-deployment-stage-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-edge-packaging-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-inference-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-job-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-stop-pipeline-execution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-sagemaker-tag-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -150,6 +1170,105 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-sagemaker-trainingjob-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-action-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-app-image-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-artifact-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-cluster-scheduler-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-cluster-scheduler-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-code-repository-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-compute-quota-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-compute-quota-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-context-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-device-fleet-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-devices-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-domain-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-hub-content-reference-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-hub-content-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-hub-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-hub-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-image-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-image-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-inference-component-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-inference-experiment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-mlflow-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-mlflow-tracking-server-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-model-card-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-model-package-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-monitoring-schedule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-partner-app-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-pipeline-execution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-pipeline-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-project-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-sagemaker-update-space-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-structure/amazon-sagemaker-endpoint-structure.json:
@@ -173,7 +1292,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -242,10 +1361,24 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-sagemaker-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-sagemaker-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-sagemaker-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-sagemaker-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-sagemaker-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
+  mcp/amazon-sagemaker-tool-crosswalk.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-sagemaker-action-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -279,6 +1412,9 @@ artifacts:
   openapi/amazon-sagemaker-cluster-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-sagemaker-cluster-extension-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-sagemaker-cluster-node-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -307,6 +1443,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-sagemaker-domain-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-sagemaker-earth-observation-jobs-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-sagemaker-edge-deployment-plan-api-openapi.yml:
@@ -462,6 +1601,9 @@ artifacts:
   openapi/amazon-sagemaker-user-profile-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-sagemaker-vector-enrichment-jobs-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-sagemaker-workforce-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -480,6 +1622,12 @@ artifacts:
   overlays/amazon-sagemaker-training-jobs-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  packages/amazon-sagemaker-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-sagemaker-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-sagemaker-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -489,10 +1637,16 @@ artifacts:
   postman/amazon-sagemaker.postman_collection.json:
     method: derived
     evidence: openapi/amazon-sagemaker
+  privacy/amazon-sagemaker-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-sagemaker-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-sagemaker-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-sagemaker-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-sagemaker-spectral-rules.yml:
@@ -511,11 +1665,54 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/sagemaker-2017-07-24.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker/service/2017-07-24/sagemaker-2017-07-24.json
+      (sha256 803be30b7273, fetched 2026-11-11T21:14:59+00:00)
+  smithy/sagemaker-edge-2020-09-23.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-edge/service/2020-09-23/sagemaker-edge-2020-09-23.json
+      (sha256 0de256a0ce6d, fetched 2026-11-11T21:15:00+00:00)
+  smithy/sagemaker-featurestore-runtime-2020-07-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-featurestore-runtime/service/2020-07-01/sagemaker-featurestore-runtime-2020-07-01.json
+      (sha256 e06ac753993f, fetched 2026-11-11T21:15:01+00:00)
+  smithy/sagemaker-geospatial-2020-05-27.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-geospatial/service/2020-05-27/sagemaker-geospatial-2020-05-27.json
+      (sha256 b17a264041ab, fetched 2026-11-11T21:15:02+00:00)
+  smithy/sagemaker-metrics-2022-09-30.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-metrics/service/2022-09-30/sagemaker-metrics-2022-09-30.json
+      (sha256 1cfa4a168d51, fetched 2026-11-11T21:15:03+00:00)
+  smithy/sagemaker-runtime-2017-05-13.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-runtime/service/2017-05-13/sagemaker-runtime-2017-05-13.json
+      (sha256 94870e7fd93f, fetched 2026-11-11T21:15:04+00:00)
+  smithy/sagemaker-runtime-http2-2025-10-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/sagemaker-runtime-http2/service/2025-10-01/sagemaker-runtime-http2-2025-10-01.json
+      (sha256 838497b5ac81, fetched 2026-11-11T21:15:05+00:00)
+  terms/amazon-sagemaker-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-sagemaker-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-sagemaker-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-sagemaker-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-sagemaker-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-sagemaker-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-sagemaker-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-sagemaker-well-known.yml:
     method: unknown
     evidence: no authorship recorded
